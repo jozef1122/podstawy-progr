@@ -1,0 +1,22 @@
+#include <vector>
+
+bool betterThanAverage(std::vector<int> classPoints, int yourPoints)
+{
+    int suma = 0;
+
+    for (int punkty : classPoints)
+    {
+        suma += punkty;
+    }
+
+    double srednia = static_cast<double>(suma + yourPoints) / (classPoints.size() + 1);
+
+    if (yourPoints > srednia)
+    {
+        return true;
+    }
+    else
+    {
+        return false;
+    }
+}
